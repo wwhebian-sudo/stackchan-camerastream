@@ -1,3 +1,15 @@
+<!-- en-overview-added -->
+> **English Overview** · *Full Chinese documentation is preserved below.*
+
+# stackchan-camerastream
+
+Remote MJPEG camera streaming and pan/tilt control firmware for **StackChan**.
+
+- **Hardware / Platform**: StackChan (ESP32-S3)
+- **Author**: [Hebian (`wwhebian-sudo`)](https://github.com/wwhebian-sudo)
+
+---
+
 # StackChan 远程摄像头 (CameraStream)
 
 把 M5Stack StackChan 变成局域网内可远程看、可远程转头的摄像头：MJPEG 视频流 HTTP 服务、云台舵机方向控制、多设备踢下线/接管、配网兜底。
